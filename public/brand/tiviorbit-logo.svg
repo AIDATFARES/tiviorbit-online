@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="64" viewBox="0 0 220 64">
+  <g>
+  <rect width="64" height="64" rx="14" fill="#c93650"/>
+  <ellipse cx="32" cy="32" rx="25" ry="10" transform="rotate(-28 32 32)" fill="none" stroke="#fff" stroke-width="3.2" opacity="0.92"/>
+  <circle cx="32" cy="32" r="12" fill="#fff"/>
+  <path d="M29.5 26.5L38 32l-8.5 5.5z" fill="#c93650"/>
+  <circle cx="52" cy="20" r="4.6" fill="#35b8a8" stroke="#c93650" stroke-width="1.6"/></g>
+  <text x="76" y="43" font-family="Bricolage Grotesque, Segoe UI, Arial, sans-serif" font-size="30" font-weight="700" fill="#f3f0ea">Tivi</text>
+  <rect x="132" y="18" width="78" height="30" rx="15" fill="#c93650"/>
+  <text x="171" y="40" text-anchor="middle" font-family="Bricolage Grotesque, Segoe UI, Arial, sans-serif" font-size="19" font-weight="700" fill="#fff">Orbit</text>
+</svg>
